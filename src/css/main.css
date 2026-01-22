@@ -181,7 +181,7 @@
         .sb-input,
         .sb-select,
         .sb-textarea {
-            @apply placeholder-dark/50;
+            @apply bg-light border-dark text-dark placeholder-dark/50;
         }
         .sb-component-button-primary {
             @apply bg-primary border-primary text-light;
@@ -197,14 +197,14 @@
         }
         .sb-divider,
         .sb-footer-bottom {
-            @apply border-neutral;
+            @apply border-dark/30;
         }
         .sb-carousel-prev,
         .sb-carousel-next {
             @apply bg-dark text-light;
         }
         .sb-carousel-dot {
-            @apply bg-dark/20;
+            @apply bg-dark/30;
         }
         .sb-carousel-dot-active {
             @apply bg-dark;
@@ -216,7 +216,7 @@
         .sb-input,
         .sb-select,
         .sb-textarea {
-            @apply placeholder-dark/50;
+            @apply bg-neutral border-dark text-dark placeholder-dark/50;
         }
         .sb-component-button-primary {
             @apply bg-primary border-primary text-light;
@@ -232,14 +232,14 @@
         }
         .sb-divider,
         .sb-footer-bottom {
-            @apply border-neutralAlt;
+            @apply border-dark/30;
         }
         .sb-carousel-prev,
         .sb-carousel-next {
             @apply bg-dark text-light;
         }
         .sb-carousel-dot {
-            @apply bg-dark/20;
+            @apply bg-dark/30;
         }
         .sb-carousel-dot-active {
             @apply bg-dark;
